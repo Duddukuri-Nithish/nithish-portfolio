@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Nithish Duddukuri — Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<canvas id="bgCanvas"></canvas>
+
+<nav>
+  <a href="#hero" class="nav-logo">ND<span>.</span>dev</a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="nav-status">
+    <span style="width:6px;height:6px;background:var(--accent2);border-radius:50%;display:inline-block;"></span>
+    Available for work<span class="blink">_</span>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-inner">
+    <div class="hero-tag">ECE Engineer · IoT · Full Stack · Pega</div>
+    <h1 class="hero-name">
+      <span class="line1">Duddukuri</span>
+      <span class="line2">Nithish</span>
+    </h1>
+    <p class="hero-desc">
+      Electronics & Communication Engineer building intelligent systems — from <strong>embedded IoT devices</strong> monitoring real ponds to <strong>enterprise Pega workflows</strong> and full-stack web applications.
+    </p>
+    <div class="hero-cta">
+      <a href="#projects" class="btn btn-primary">View Projects ↓</a>
+      <a href="mailto:nithishduddukuri@gmail.com" class="btn btn-outline">Get In Touch</a>
+    </div>
+    <div class="hero-stats">
+      <div>
+        <div class="stat-num">3+</div>
+        <div class="stat-label">Live Deployments</div>
+      </div>
+      <div>
+        <div class="stat-num">2</div>
+        <div class="stat-label">Pega Certifications</div>
+      </div>
+      <div>
+        <div class="stat-num">7.9</div>
+        <div class="stat-label">CGPA</div>
+      </div>
+      <div>
+        <div class="stat-num">4+</div>
+        <div class="stat-label">Tech Domains</div>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-hint">
+    <span>Scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-num">01</span>
+      <h2 class="section-title">About</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="about-grid">
+      <div class="about-text reveal-left">
+        <p>I'm <strong>Nithish Duddukuri</strong>, an ECE student from Hyderabad with a passion for building systems that bridge <strong>hardware and software</strong> — whether that's deploying IoT sensors in real ponds or architecting enterprise workflows in Pega.</p>
+        <p>Currently deepening my full-stack skills with <strong>Python, Flask, and JavaScript</strong> at Codegnan, while also having achieved <strong>PCSSA and PCSA certifications</strong> from Pega Systems — a rare combination of embedded and enterprise expertise.</p>
+        <p>Beyond code, I volunteer with the <strong>ECE Ambassadors Club</strong> and actively contribute to social welfare initiatives in the community.</p>
+      </div>
+      <div class="reveal">
+        <div class="skills-cat-label">Core Technologies</div>
+        <div class="skills-grid">
+          <div class="skill-pill">Python</div>
+          <div class="skill-pill">Java</div>
+          <div class="skill-pill">Pega BPM</div>
+          <div class="skill-pill">IoT / RPi</div>
+          <div class="skill-pill">HTML / CSS</div>
+          <div class="skill-pill">JavaScript</div>
+          <div class="skill-pill">SQL / MySQL</div>
+          <div class="skill-pill">MicroPython</div>
+          <div class="skill-pill">Flask</div>
+          <div class="skill-pill">Git / VS Code</div>
+          <div class="skill-pill">Embedded C</div>
+          <div class="skill-pill">GenAI Dev</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-num">02</span>
+      <h2 class="section-title">Experience</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="timeline">
+
+      <div class="timeline-item reveal">
+        <div class="t-date">Jul 2024<br>– Jan 2025</div>
+        <div class="t-dot"></div>
+        <div class="t-body">
+          <div class="t-company">Pega Systems</div>
+          <div class="t-role">Pega Trainee & Certified System Architect</div>
+          <ul class="t-points">
+            <li>Achieved PCSSA and PCSA credentials through structured enterprise training.</li>
+            <li>Implemented workflows, SLA tracking, business rules, and integrations with EMR platforms, payment gateways, and verification services.</li>
+            <li>Applied role-based access control and encryption for healthcare & financial data compliance.</li>
+          </ul>
+          <div class="cert-badges">
+            <span class="badge">PCSSA</span>
+            <span class="badge">PCSA</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal">
+        <div class="t-date">Jul 2025<br>– Present</div>
+        <div class="t-dot"></div>
+        <div class="t-body">
+          <div class="t-company">Codegnan Training Institute · Hyderabad</div>
+          <div class="t-role">Full Stack Python Developer Trainee</div>
+          <ul class="t-points">
+            <li>Completed modules in Python, HTML, CSS, SQL; currently advancing into Flask and JavaScript for full-stack apps.</li>
+            <li>Gained hands-on experience with responsive web pages and database-driven projects integrating front and back ends.</li>
+            <li>Building real-world projects to strengthen deployment skills and coding efficiency.</li>
+          </ul>
+          <div class="cert-badges">
+            <span class="badge">Python</span>
+            <span class="badge">Flask</span>
+            <span class="badge">MySQL</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-num">03</span>
+      <h2 class="section-title">Projects</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="projects-grid">
+
+      <div class="project-card reveal">
+        <div class="proj-icon" style="background:rgba(0,229,255,0.08);">🌊</div>
+        <div class="proj-num">01 — IoT / Embedded</div>
+        <div class="proj-title">Water Quality Monitoring System</div>
+        <p class="proj-desc">Designed and deployed an embedded IoT system to monitor pH, turbidity, and TDS in real pond water. Integrated GPS, OLED display, and cloud connectivity, accessible via the AquaSpecs mobile app. Deployed across 3 live ponds.</p>
+        <div class="proj-tags">
+          <span class="proj-tag">Raspberry Pi Pico W</span>
+          <span class="proj-tag">MicroPython</span>
+          <span class="proj-tag">IoT</span>
+          <span class="proj-tag">GPS</span>
+          <span class="proj-tag">OLED</span>
+        </div>
+        <div class="proj-live">✓ LIVE DEPLOYMENT — 3 PONDS</div>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="proj-icon" style="background:rgba(0,255,157,0.08);">🏥</div>
+        <div class="proj-num">02 — Enterprise BPM</div>
+        <div class="proj-title">Patient Registration System</div>
+        <p class="proj-desc">Built a Pega case type to automate patient onboarding with real-time validation, duplicate checks, and EMR/insurance integration. Configured SLA tracking, automated alerts, role-based access, and encrypted health data.</p>
+        <div class="proj-tags">
+          <span class="proj-tag">Pega AI Tool</span>
+          <span class="proj-tag">Java</span>
+          <span class="proj-tag">EMR Integration</span>
+          <span class="proj-tag">SLA</span>
+          <span class="proj-tag">HIPAA</span>
+        </div>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="proj-icon" style="background:rgba(255,107,53,0.08);">🛒</div>
+        <div class="proj-num">03 — Full Stack Python</div>
+        <div class="proj-title">E-Commerce Platform</div>
+        <p class="proj-desc">Built a full-stack e-commerce web application using Flask and MySQL. Features include user authentication, product catalog with search & filter, shopping cart, order management, and an admin dashboard for inventory control.</p>
+        <div class="proj-tags">
+          <span class="proj-tag">Python</span>
+          <span class="proj-tag">Flask</span>
+          <span class="proj-tag">MySQL</span>
+          <span class="proj-tag">HTML/CSS</span>
+          <span class="proj-tag">JavaScript</span>
+          <span class="proj-tag">Jinja2</span>
+        </div>
+        <div class="proj-flask">⚙ FULL STACK — FLASK + MYSQL</div>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="proj-icon" style="background:rgba(147,51,234,0.1);">📝</div>
+        <div class="proj-num">04 — Full Stack Python</div>
+        <div class="proj-title">Notes Management App</div>
+        <p class="proj-desc">Developed a full-stack notes management web app with Flask and SQLite. Supports user login/register, create/edit/delete notes, rich-text formatting, tag-based organisation, and a clean responsive UI built with HTML, CSS & JavaScript.</p>
+        <div class="proj-tags">
+          <span class="proj-tag">Python</span>
+          <span class="proj-tag">Flask</span>
+          <span class="proj-tag">SQLite</span>
+          <span class="proj-tag">HTML/CSS</span>
+          <span class="proj-tag">JavaScript</span>
+          <span class="proj-tag">REST API</span>
+        </div>
+        <div class="proj-flask2">⚙ FULL STACK — FLASK + SQLITE</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="skills-container">
+    <div class="section-header reveal">
+      <span class="section-num">04</span>
+      <h2 class="section-title">Skills</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="skills-categories">
+      <div class="skill-cat reveal">
+        <div class="skill-cat-title">Languages</div>
+        <div class="skill-items">
+          <span class="skill-item">Python</span>
+          <span class="skill-item">Java</span>
+          <span class="skill-item">C</span>
+          <span class="skill-item">JavaScript</span>
+          <span class="skill-item">HTML / CSS</span>
+        </div>
+      </div>
+      <div class="skill-cat reveal">
+        <div class="skill-cat-title">Frameworks & Tech</div>
+        <div class="skill-items">
+          <span class="skill-item">Flask</span>
+          <span class="skill-item">Pega GenAI</span>
+          <span class="skill-item">MicroPython</span>
+          <span class="skill-item">MySQL</span>
+          <span class="skill-item">REST APIs</span>
+        </div>
+      </div>
+      <div class="skill-cat reveal">
+        <div class="skill-cat-title">Hardware & IoT</div>
+        <div class="skill-items">
+          <span class="skill-item">Raspberry Pi</span>
+          <span class="skill-item">Embedded C</span>
+          <span class="skill-item">Sensors (pH/TDS)</span>
+          <span class="skill-item">GPS Modules</span>
+          <span class="skill-item">OLED Display</span>
+        </div>
+      </div>
+      <div class="skill-cat reveal">
+        <div class="skill-cat-title">Tools & Domains</div>
+        <div class="skill-items">
+          <span class="skill-item">VS Code</span>
+          <span class="skill-item">Git</span>
+          <span class="skill-item">Jupyter</span>
+          <span class="skill-item">Circuit Design</span>
+          <span class="skill-item">DBM</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-num">05</span>
+      <h2 class="section-title">Education</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="edu-card reveal">
+      <div class="edu-top">
+        <div>
+          <div class="edu-school">Guru Nanak College</div>
+          <div class="edu-degree">B.E. — Electronics & Communication Engineering</div>
+          <div class="edu-dates">Nov 2021 — Aug 2025</div>
+        </div>
+        <div class="edu-cgpa">CGPA: 7.9</div>
+      </div>
+      <div class="coursework-label">Relevant Coursework</div>
+      <div class="coursework-grid">
+        <div class="course-chip">Artificial Intelligence</div>
+        <div class="course-chip">Systems Programming</div>
+        <div class="course-chip">Embedded Systems</div>
+        <div class="course-chip">Signals & Systems</div>
+        <div class="course-chip">Internet of Things</div>
+        <div class="course-chip">Circuit Designing</div>
+        <div class="course-chip">Database Management</div>
+        <div class="course-chip">MP / MC</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VOLUNTEER -->
+<section id="volunteer">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-num">06</span>
+      <h2 class="section-title">Community</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="vol-card reveal">
+      <div class="vol-left">
+        <div class="vol-org">ECE Ambassadors Club</div>
+        <div class="vol-period">Aug 2023 — Present</div>
+        <div class="vol-role-title">Member & Volunteer<br>Social Welfare Organization</div>
+      </div>
+      <div>
+        <ul class="vol-points">
+          <li>Organized technical workshops, student engagement activities, and academic development initiatives.</li>
+          <li>Supported orphanages, coordinated donation drives, and participated in community cleaning campaigns.</li>
+          <li>Led tree-planting campaigns as part of ongoing environmental sustainability efforts.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="contact-inner reveal">
+    <h2 class="contact-title">Let's Build<br><span class="highlight">Something Real</span></h2>
+    <p class="contact-sub">Open to internships, collaborations, and full-time opportunities in embedded systems, full-stack development, or enterprise platforms.</p>
+    <div class="contact-links">
+      <a href="mailto:nithishduddukuri@gmail.com" class="contact-link"><span>✉</span> nithishduddukuri@gmail.com</a>
+      <a href="tel:+919703983189" class="contact-link"><span>✆</span> +91 9703983189</a>
+      <a href="https://linkedin.com" target="_blank" class="contact-link"><span>in</span> LinkedIn</a>
+      <a href="https://github.com" target="_blank" class="contact-link"><span>⌥</span> GitHub</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2025 <span class="footer-accent">Duddukuri Nithish</span> — Hyderabad, Telangana</p>
+  <p class="footer-right">Designed & Built by Nithish <span class="footer-accent">✦</span></p>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
